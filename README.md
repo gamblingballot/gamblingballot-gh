@@ -2,7 +2,7 @@
 
 Betting sites and online casinos on the Gaming Commission of Ghana's licensed list, rated by players. No affiliate links, no paid places. 18+ only.
 
-**[Website](https://rankup-webdev.github.io/gamblingballot-gh/)** · **[Open the app](https://gamblingballot-gh.pages.dev/)** · [Gaming Commission of Ghana](https://www.gamingcommission.gov.gh/licensed-operators/)
+**[Website](https://rankup-webdev.github.io/gamblingballot-gh/)** · **[Open the app](https://gamblingballot-gh.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Gaming Commission of Ghana](https://www.gamingcommission.gov.gh/licensed-operators/)
 
 > Gambling is paid entertainment, and over time the operator wins. Set a limit first, never chase losses, never borrow to play. 18+ only. If gambling stops being fun, free and confidential help is available: [Mental Health Authority](https://mha-ghana.com/) (0800 678 678)
 
