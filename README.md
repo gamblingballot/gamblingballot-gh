@@ -26,6 +26,12 @@ The Commission must approve every advert by an operator. Adverts must carry an 1
 
 The Mental Health Authority runs a free helpline on 0800 678 678, open day and night. The Gaming Commission also handles self-exclusion requests, but we found no public form, so contact the Commission directly.
 
+## 39 licensed brands in the registry
+
+1xBet · 22Bet · AfriluckBet · Afrinova · Alfabet · Bangbet · BC.Game · Betano · Betbooker · Betfox · Betika · BetKing · betPawa · Betrica · Betway · Betwinner · Bingobets · Boltbet · Dbet · Football.com · Goldbet · Herobet · iLotbet · Jackpot City · Kbet · Keedbet · Kitobet · Lumospin · Melbet · MSport · Mulasport · Mybet.Africa · Nexbet · Odibets · Premier Bet · Sika777 · Soccabet · SportyBet · Wiwi Casino
+
+Source: Gaming Commission of Ghana, checked on 27 December 2026. The order is alphabetical, and a place on the list is not a recommendation.
+
 ## How the player rating works
 
 The app deals the brands as a deck of cards and asks one question about each: would you recommend it? Swipe right for yes, left for no, and down if you have never played there. A brand you have not played with is left out of the count, so nobody has to guess. The website shows the current top ten, read live from the app.
